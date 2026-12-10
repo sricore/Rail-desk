@@ -2,6 +2,10 @@
 
 A static academic mini project built with HTML, CSS and JavaScript. Check simulated availability, calculate fares, book tickets, search reservations and cancel tickets. No backend, payment or real railway service.
 
+**we use netlify for deploy our project for custom domain**
+
+website link - https://raildesk.netlify.app
+
 ## Run
 Open `index.html` in a modern browser. For a consistent local origin, optionally run `python -m http.server 8000` and open `http://localhost:8000/`. Python is only an optional static file server, not application logic.
 
